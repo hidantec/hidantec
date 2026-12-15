@@ -2,7 +2,7 @@
 
 **Self-Hosted Enterprise Software & Automation Builder (Next.js 16 · Fastify · PostgreSQL/PostGIS · Expo · n8n · Docker)**
 
-📍 Yogyakarta, Indonesia (GMT+7) · 🌐 Storefront & Demos: **[hidantec.github.io](https://hidantec.github.io)** · 🛒 Digital Kits: **[lynk.id/tecers](https://lynk.id/tecers)** · ✉️ `hidan.tecers@gmail.com` · 💬 **[WhatsApp +62 812-2190-0326](https://wa.me/6281221900326)**
+📍 Yogyakarta, Indonesia (GMT+7) · 🌐 Storefront & Demos: **[hidantec.github.io](https://hidantec.github.io)** · 🌍 Global USD Store: **[hidantec.gumroad.com](https://hidantec.gumroad.com)** · 🛒 ID Store: **[lynk.id/tecers](https://lynk.id/tecers)** · ✉️ `hidan.tecers@gmail.com` · 💬 **[WhatsApp +62 812-2190-0326](https://wa.me/6281221900326)**
 
 ---
 
@@ -22,6 +22,7 @@ I build **zero-subscription, self-hosted business software** engineered from 10+
 
 ### 💼 Looking for White-Label Deployment or Source Code Licensing?
 
-- 🏆 **TRAJA ERP Full-Stack Kit / Agency White-Label:** **[hidantec.github.io/traja](https://hidantec.github.io/traja/)**
-- 🛒 **Digital Storefront:** **[lynk.id/tecers](https://lynk.id/tecers)**
-- ✉️ **Global Inquiries & USD Invoices:** `hidan.tecers@gmail.com` · 💬 **[WhatsApp](https://wa.me/6281221900326)**
+- 🏆 **TRAJA ERP Full-Stack Kit ($99 USD on Gumroad):** **[hidantec.gumroad.com/l/traja-erp](https://hidantec.gumroad.com/l/traja-erp)** · **[Live Architecture & ROI](https://hidantec.github.io/traja/?lang=en)**
+- 🤖 **n8n Warehouse & PDF Pricelist Bot ($29 USD on Gumroad):** **[hidantec.gumroad.com/l/n8n-warehouse-pdf-bot](https://hidantec.gumroad.com/l/n8n-warehouse-pdf-bot)**
+- 🌍 **All Global USD Products:** **[hidantec.gumroad.com](https://hidantec.gumroad.com)** · 🛒 **Indonesia Store:** **[lynk.id/tecers](https://lynk.id/tecers)**
+- ✉️ **White-Label & Enterprise Inquiries:** `hidan.tecers@gmail.com` · 💬 **[WhatsApp](https://wa.me/6281221900326)**
