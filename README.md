@@ -1,35 +1,27 @@
 # Hi, I'm Ahmad Budiman 👋 (Tecers Production)
 
-**AI Workflow Automation Specialist (n8n, Docker, Telegram/WA Bots) · Full-Stack Mobile/Web Builder · Python/Playwright Automation**
+**Self-Hosted Enterprise Software & Automation Builder (Next.js 16 · Fastify · PostgreSQL/PostGIS · Expo · n8n · Docker)**
 
-📍 Yogyakarta, Indonesia (GMT+7 · Available for **Global Remote** & **B2B Automation Projects**)  
-🌐 Portfolio & Services: **[hidantec.github.io](https://hidantec.github.io)** · 🛒 Pro Kits & Store: **[lynk.id/tecers](https://lynk.id/tecers)** · 💬 WhatsApp: **[+62 812-2190-0326](https://wa.me/6281221900326)** · ✉️ `hidan.tec94@gmail.com`
+📍 Yogyakarta, Indonesia (GMT+7) · 🌐 Storefront & Demos: **[hidantec.github.io](https://hidantec.github.io)** · 🛒 Digital Kits: **[lynk.id/tecers](https://lynk.id/tecers)** · ✉️ `hidan.tecers@gmail.com` · 💬 **[WhatsApp +62 812-2190-0326](https://wa.me/6281221900326)**
 
 ---
 
-### 🚀 What I Build (Production, Not Toys)
+### 🚀 Commercial Products & Production Systems (`$0/mo` Self-Hosted Philosophy)
 
-I combine **10+ years of warehouse, inventory, and e-commerce operations leadership** with practical engineering to ship **low-cost, high-reliability automation systems and commercial mobile apps**:
+I build **zero-subscription, self-hosted business software** engineered from 10+ years of real warehouse, distribution, and e-commerce operations:
 
-| Project | Stack | Real-World Impact |
+| Product / System | Tech Stack | Highlights |
 | :--- | :--- | :--- |
-| **[n8n Warehouse & PDF Pricelist Bot Starter](https://github.com/hidantec/n8n-warehouse-pdf-bot)** | `n8n` · `Docker` · `Gotenberg 8` · `Telegram API` | 24/7 self-hosted inventory lookup & instant PDF catalog generator (`$0/mo` server cost). Live demo: [@PJM_Yogyabot](https://t.me/PJM_Yogyabot). |
-| **Ubah Kata Berbeda (Google Play Store)** | `React 19` · `TypeScript` · `Capacitor` · `AdMob` · `Play Billing` | Published Indonesian word-ladder mobile game (`v1.4.0`), 15,000+ KBBI dictionary, BFS anti-deadlock engine, 14 animated 3D themes, **352+ automated tests**. |
-| **Multi-Store E-Commerce Ops & Margin Audit** | `Python` · `Playwright` · `Excel Pipelines` · `PDF` | Multi-variant publishing, fee-aware tiered pricing guardrails, and automated ROAS/profit audit reports across Shopee & TikTok Shop. |
-| **Auto Produk AI (Mobile SaaS)** | `Capacitor Android` · `Firebase` · `Gemini AI` | AI studio catalog generator, multi-channel SEO copywriter, and COGS Margin Guard app for SMB online sellers. |
+| **[TRAJA — ERP Accounting, Distribution & GPS Field Sales](https://hidantec.github.io/traja/)** | `Fastify` · `PostgreSQL + PostGIS` · `Next.js 16` · `Expo` | **94 SQL migrations**, **1,174+ passing tests** (`671` API, `407` Dashboard, `96` Mobile), GPS radius & local face verification, offline orders, multi-warehouse stock, PPh 23, bank recon, fixed assets & white-label branding. |
+| **[n8n Warehouse Inventory & PDF Pricelist Bot](https://github.com/hidantec/n8n-warehouse-pdf-bot)** | `n8n` · `Docker` · `Gotenberg 8` · `Telegram API` | 24/7 self-hosted inventory lookup & instant A4 PDF catalog generator (`$0/mo` server cost). Live demo: [@PJM_Yogyabot](https://t.me/PJM_Yogyabot). |
+| **Tecers Security Watchdog Pro** | `PowerShell` · `AES-256` · `Windows Native` | 12-layer read-only Windows forensic scanner + adaptive 24/7 multi-PC/branch monitor with encrypted relay & Telegram alerts. |
+| **Anti-Margin-Loss & ROAS Calculator Pro** | `Offline-First Web App` · `PWA` | Zero-server marketplace COGS, fee-cap, break-even ROAS (+11% VAT), and multi-store SKU audit app. |
+| **Ubah Kata Berbeda (Google Play Store)** | `React 19` · `TypeScript` · `Capacitor` · `AdMob` | Published Indonesian word-ladder mobile game (`v1.4.0`), 15,000+ KBBI dictionary, BFS anti-deadlock engine, **352+ automated tests**. |
 
 ---
 
-### 🛠️ Core Tech Stack
+### 💼 Looking for White-Label Deployment or Source Code Licensing?
 
-- **Automation & AI:** `n8n (Self-Hosted Docker)` · `Telegram & WhatsApp Bots` · `Gotenberg PDF Engine` · `Google Gemini / LLM Workflows` · `Webhook Proxies`
-- **Apps & Frontend:** `TypeScript` · `React 19` · `Vite` · `Tailwind CSS` · `Capacitor Android` · `Firebase` · `AdMob & Play Billing`
-- **Scripting & QA:** `Python` · `Playwright` · `Node Test Runner` · `Automated Visual Viewport QA` · `Git / GitHub`
-
----
-
-### 💼 Open for Remote Roles & Freelance Projects
-
-Looking for someone who can **build & self-host n8n AI workflows**, **automate Excel/PDF/e-commerce operations**, or **ship clean React/Android apps**?
-
-👉 **[View Services & Book a Demo](https://hidantec.github.io)** · ✉️ **hidan.tec94@gmail.com** · 💬 **[Chat on WhatsApp](https://wa.me/6281221900326)**
+- 🏆 **TRAJA ERP Full-Stack Kit / Agency White-Label:** **[hidantec.github.io/traja](https://hidantec.github.io/traja/)**
+- 🛒 **Digital Storefront:** **[lynk.id/tecers](https://lynk.id/tecers)**
+- ✉️ **Global Inquiries & USD Invoices:** `hidan.tecers@gmail.com` · 💬 **[WhatsApp](https://wa.me/6281221900326)**
